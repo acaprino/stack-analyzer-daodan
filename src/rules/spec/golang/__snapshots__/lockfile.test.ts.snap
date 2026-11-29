@@ -95,6 +95,7 @@ exports[`golang (lockfile) > should match everything 1`] = `
   "event-store",
   "fastly",
   "fiber",
+  "firebase",
   "firebase.firestore",
   "firecrawl",
   "flagd",

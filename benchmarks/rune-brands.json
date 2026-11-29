@@ -186,7 +186,7 @@
      "name": "dotenv"
     }
    ],
-   "reason": "the npm package of dotenv.org (motdotla); @next/env is Next.js's, and the crates.io, Packagist and RubyGems packages are other projects."
+   "reason": "the npm package of motdotla/dotenv, the site the brand gives; @next/env is Next.js's, and the crates.io, Packagist and RubyGems packages are other projects."
   },
   "firestore": {
    "rank": 26,
