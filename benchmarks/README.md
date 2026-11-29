@@ -204,6 +204,24 @@ python3 benchmarks/stack-corpus.py compare ../daodan/benchmarks/project-model ..
 node benchmarks/replay-declarations.mjs ../stack-analyser-baseline . ../daodan/benchmarks/project-model coverage.json
 ```
 
+## Rune coverage
+
+This rule decides which technologies of the catalogue of [Rune Icons Brands](https://www.runeicons.com/brands) (npm `runeicons-brands` 0.1.0: 1,125 brands, each with a slug, a name and a site) the fork must recognise. Daodan's owner asked on 29 November 2026 for the 20 to 50 most important or most used of those the fork does not recognise, libraries everyone uses included. It was written and committed before any list was fetched.
+
+1. **List.** The lists of "Ecosystem coverage" (the nine ecosystems, down to 1% of the dependent repositories of each one's most depended-on package), fetched again with each package's homepage and repository.
+2. **Brand of a package.** A brand whose slug or name, cut to lower-case letters and digits, is the package's name, its npm scope, or the last segment of its name (`/` or `:` separated); or a brand whose site has the host of the package's homepage, `www.` left out, when that host is no code host (the host of a repository URL in the lists).
+3. **Candidate.** A brand with at least one such package that the matcher of release 1.27.6-daodan.7 (`dependencies.detect`) does not recognise.
+4. **Rank.** By the best share of its unrecognised packages: their dependent repositories over those of their ecosystem's most depended-on package, the count the threshold of "Ecosystem coverage" already uses, which puts ecosystems that count differently on one scale.
+5. **Decision.** The first 50 candidates are read and decided by hand. One is kept when the package is the brand's own technology, published by the brand, and the technology fits a type of `src/types/techs.ts`; a language is go-enry's for Daodan, and left out. A kept brand gets a rule with its packages of the list that are its own, under the id of Daodan's registry when the registry has the technology, else under the brand's slug.
+
+```sh
+node benchmarks/ecosystem-coverage.mjs fetch lists.json
+node benchmarks/rune-coverage.mjs candidates lists.json ../runeicons-brands ../stack-analyser-baseline
+node benchmarks/rune-coverage.mjs check lists.json ../runeicons-brands benchmarks/rune-brands.json .
+```
+
+`rune-brands.json` holds the 50 decisions. `check` refuses a kept package that is not in the list, that the rule of point 2 does not give to its brand, or that the package at the given folder does not recognise as the brand's technology.
+
 ## Startup
 
 `startup.mjs` runs one CLI five times on one project and prints the five times and their median, in milliseconds, each measured from spawn to exit of the whole process. It exits with 1 when the median is above `--max-ms`. Every run happens in an empty temporary folder, so the CLI's output file never lands in the repository, and a run that fails or writes no output is an error (exit 2), never a fast time.
