@@ -14,5 +14,7 @@ register({
     { type: 'maven', name: 'io.grpc:grpc-netty' },
     { type: 'maven', name: 'io.grpc:grpc-stub' },
     { type: 'rust', name: 'tonic' },
+    { type: 'npm', name: '@grpc/proto-loader' },
+    { type: 'npm', name: 'grpc' },
   ],
 });

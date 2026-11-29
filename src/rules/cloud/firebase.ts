@@ -18,5 +18,11 @@ register({
     },
     { type: 'python', name: 'firebase-admin' },
     { type: 'swiftpm', name: 'github.com/firebase/firebase-ios-sdk' },
+    { type: 'npm', name: 'firebase-admin' },
+    { type: 'pub', name: 'firebase_core' },
+    { type: 'pub', name: 'firebase_auth' },
+    { type: 'pub', name: 'firebase_storage' },
+    { type: 'pub', name: 'firebase_database' },
+    { type: 'pub', name: 'firebase' },
   ],
 });

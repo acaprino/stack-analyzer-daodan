@@ -18,5 +18,6 @@ register({
     { type: 'docker', name: 'amazon/aws-cli' },
     { type: 'php', name: 'aws/aws-sdk-php' },
     { type: 'githubAction', name: 'aws-actions/configure-aws-credentials' },
+    { type: 'python', name: 'awscli' },
   ],
 });

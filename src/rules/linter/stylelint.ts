@@ -5,4 +5,5 @@ register({
   name: 'Stylelint',
   type: 'linter',
   files: ['.stylelint', '.stylelintrc.cjs', '.stylelintrc.json', '.stylelintrc.js'],
+  dependencies: [{ type: 'npm', name: 'stylelint' }],
 });

@@ -1,6 +1,8 @@
 import './biomejs.js';
+import './commitlint.js';
 import './eslint.js';
 import './golangcilint.js';
+import './mypy.js';
 import './oxlint.js';
 import './phpstan.js';
 import './prettier.js';

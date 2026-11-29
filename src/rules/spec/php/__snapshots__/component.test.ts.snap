@@ -106,6 +106,7 @@ exports[`php > should match everything 1`] = `
   "intercom",
   "jms-serializer",
   "joomla",
+  "jquery",
   "jsonschema",
   "kinde",
   "klaviyo",
@@ -432,6 +433,11 @@ exports[`php > should match everything 2`] = `
   [
     "php",
     "components/bootstrap",
+    "0.0.0",
+  ],
+  [
+    "php",
+    "components/jquery",
     "0.0.0",
   ],
   [

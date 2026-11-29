@@ -15,5 +15,6 @@ register({
     { type: 'php', name: 'influxdata/influxdb-client-php' },
     { type: 'python', name: 'influxdb-client' },
     { type: 'golang', name: 'github.com/influxdata/influxdb-client-go/v2' },
+    { type: 'golang', name: 'github.com/influxdata/influxdb' },
   ],
 });

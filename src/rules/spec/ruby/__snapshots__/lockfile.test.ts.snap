@@ -71,6 +71,7 @@ exports[`ruby (component) > should match everything 1`] = `
   "browserstack",
   "bugsnag",
   "bundler",
+  "capistrano",
   "capybara",
   "chargebee",
   "circleci",
@@ -87,6 +88,7 @@ exports[`ruby (component) > should match everything 1`] = `
   "dependabot",
   "docusign",
   "elasticsearch",
+  "fastlane",
   "fastly",
   "firebase",
   "freshdesk",
@@ -262,6 +264,11 @@ exports[`ruby (component) > should match everything 2`] = `
   [
     "ruby",
     "algolia",
+    "1.0.0",
+  ],
+  [
+    "ruby",
+    "algoliasearch",
     "1.0.0",
   ],
   [
@@ -621,6 +628,11 @@ exports[`ruby (component) > should match everything 2`] = `
   ],
   [
     "ruby",
+    "capistrano",
+    "1.0.0",
+  ],
+  [
+    "ruby",
     "capybara",
     "1.0.0",
   ],
@@ -727,6 +739,11 @@ exports[`ruby (component) > should match everything 2`] = `
   [
     "ruby",
     "elasticsearch",
+    "1.0.0",
+  ],
+  [
+    "ruby",
+    "fastlane",
     "1.0.0",
   ],
   [

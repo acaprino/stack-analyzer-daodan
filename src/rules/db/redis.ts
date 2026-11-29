@@ -39,5 +39,6 @@ register({
     // The starter brings Spring Data Redis and the Lettuce client: it connects to Redis.
     { type: 'maven', name: 'org.springframework.boot:spring-boot-starter-data-redis' },
     { type: 'maven', name: 'org.springframework.boot:spring-boot-starter-data-redis-reactive' },
+    { type: 'golang', name: 'github.com/go-redis/redis' },
   ],
 });

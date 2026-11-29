@@ -80,6 +80,7 @@ exports[`python lockfile: pyproject.toml > should match everything 1`] = `
   "clickhouse",
   "cloudflare",
   "cloudinary",
+  "codecov",
   "cohereai",
   "composio",
   "conekta",
@@ -221,15 +222,18 @@ exports[`python lockfile: pyproject.toml > should match everything 1`] = `
   "modelscope",
   "mongodb",
   "mongodbatlas",
+  "mypy",
   "mysql",
   "nats",
   "neo4j",
   "neondb",
+  "networkx",
   "newrelic",
   "novu",
   "numpy",
   "okta",
   "ollama",
+  "onnx",
   "open-food-facts",
   "openai",
   "openapi",
@@ -259,6 +263,7 @@ exports[`python lockfile: pyproject.toml > should match everything 1`] = `
   "polarsh",
   "postgresql",
   "posthog",
+  "pre-commit",
   "prometheus",
   "propelauth",
   "protobuf",
@@ -295,6 +300,7 @@ exports[`python lockfile: pyproject.toml > should match everything 1`] = `
   "scikitlearn",
   "scipy",
   "scrapy",
+  "seaborn",
   "segment",
   "selenium",
   "sendgrid",
@@ -354,6 +360,7 @@ exports[`python lockfile: pyproject.toml > should match everything 1`] = `
   "wolframalpha",
   "workos",
   "xai",
+  "xgboost",
   "yandex-cloud",
   "youtube",
   "zuora",
@@ -684,6 +691,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "awscli",
+    "1.0.0",
+  ],
+  [
+    "python",
     "azure-ai-documentintelligence",
     "1.0.0",
   ],
@@ -809,6 +821,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "codecov",
+    "1.0.0",
+  ],
+  [
+    "python",
     "cohere",
     "1.0.0",
   ],
@@ -930,6 +947,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   [
     "python",
     "djangorestframework",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "docker",
     "1.0.0",
   ],
   [
@@ -1554,6 +1576,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "mypy",
+    "1.0.0",
+  ],
+  [
+    "python",
     "mysql-connector-python",
     "1.0.0",
   ],
@@ -1579,6 +1606,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "networkx",
+    "1.0.0",
+  ],
+  [
+    "python",
     "newrelic",
     "1.0.0",
   ],
@@ -1600,6 +1632,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   [
     "python",
     "onepassword-sdk",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "onnx",
     "1.0.0",
   ],
   [
@@ -1740,6 +1777,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   [
     "python",
     "posthog",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "pre-commit",
     "1.0.0",
   ],
   [
@@ -2019,6 +2061,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "seaborn",
+    "1.0.0",
+  ],
+  [
+    "python",
     "selenium",
     "1.0.0",
   ],
@@ -2135,6 +2182,16 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   [
     "python",
     "tensorflow",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "tensorflow-estimator",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "tensorflow-gpu",
     "1.0.0",
   ],
   [
@@ -2289,6 +2346,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "xgboost",
+    "1.0.0",
+  ],
+  [
+    "python",
     "yandexcloud",
     "1.0.0",
   ],
@@ -2385,6 +2447,7 @@ exports[`python lockfile: requirements.txt > should match everything 1`] = `
   "clickhouse",
   "cloudflare",
   "cloudinary",
+  "codecov",
   "cohereai",
   "composio",
   "conekta",
@@ -2526,15 +2589,18 @@ exports[`python lockfile: requirements.txt > should match everything 1`] = `
   "modelscope",
   "mongodb",
   "mongodbatlas",
+  "mypy",
   "mysql",
   "nats",
   "neo4j",
   "neondb",
+  "networkx",
   "newrelic",
   "novu",
   "numpy",
   "okta",
   "ollama",
+  "onnx",
   "open-food-facts",
   "openai",
   "openapi",
@@ -2564,6 +2630,7 @@ exports[`python lockfile: requirements.txt > should match everything 1`] = `
   "polarsh",
   "postgresql",
   "posthog",
+  "pre-commit",
   "prometheus",
   "propelauth",
   "protobuf",
@@ -2601,6 +2668,7 @@ exports[`python lockfile: requirements.txt > should match everything 1`] = `
   "scikitlearn",
   "scipy",
   "scrapy",
+  "seaborn",
   "segment",
   "selenium",
   "sendgrid",
@@ -2660,6 +2728,7 @@ exports[`python lockfile: requirements.txt > should match everything 1`] = `
   "wolframalpha",
   "workos",
   "xai",
+  "xgboost",
   "yandex-cloud",
   "youtube",
   "zuora",
@@ -2990,6 +3059,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   ],
   [
     "python",
+    "awscli",
+    "1.0.0",
+  ],
+  [
+    "python",
     "azure-ai-documentintelligence",
     "1.0.0",
   ],
@@ -3115,6 +3189,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   ],
   [
     "python",
+    "codecov",
+    "1.0.0",
+  ],
+  [
+    "python",
     "cohere",
     "1.0.0",
   ],
@@ -3236,6 +3315,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   [
     "python",
     "djangorestframework",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "docker",
     "1.0.0",
   ],
   [
@@ -3860,6 +3944,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   ],
   [
     "python",
+    "mypy",
+    "1.0.0",
+  ],
+  [
+    "python",
     "mysql-connector-python",
     "1.0.0",
   ],
@@ -3885,6 +3974,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   ],
   [
     "python",
+    "networkx",
+    "1.0.0",
+  ],
+  [
+    "python",
     "newrelic",
     "1.0.0",
   ],
@@ -3906,6 +4000,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   [
     "python",
     "onepassword-sdk",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "onnx",
     "1.0.0",
   ],
   [
@@ -4046,6 +4145,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   [
     "python",
     "posthog",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "pre-commit",
     "1.0.0",
   ],
   [
@@ -4325,6 +4429,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   ],
   [
     "python",
+    "seaborn",
+    "1.0.0",
+  ],
+  [
+    "python",
     "selenium",
     "1.0.0",
   ],
@@ -4436,6 +4545,16 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   [
     "python",
     "tensorflow",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "tensorflow-estimator",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "tensorflow-gpu",
     "1.0.0",
   ],
   [
@@ -4586,6 +4705,11 @@ exports[`python lockfile: requirements.txt > should match everything 2`] = `
   [
     "python",
     "workos",
+    "1.0.0",
+  ],
+  [
+    "python",
+    "xgboost",
     "1.0.0",
   ],
   [

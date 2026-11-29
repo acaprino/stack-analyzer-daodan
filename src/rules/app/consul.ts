@@ -7,5 +7,6 @@ register({
   dependencies: [
     { type: 'docker', name: 'consul' },
     { type: 'golang', name: 'github.com/hashicorp/consul/api' },
+    { type: 'golang', name: 'github.com/hashicorp/consul' },
   ],
 });

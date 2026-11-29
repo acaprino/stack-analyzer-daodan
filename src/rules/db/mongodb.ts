@@ -34,5 +34,6 @@ register({
     { type: 'maven', name: 'org.springframework.boot:spring-boot-starter-data-mongodb' },
     { type: 'maven', name: 'org.springframework.boot:spring-boot-starter-data-mongodb-reactive' },
     { type: 'nuget', name: 'MongoDB.Driver' },
+    { type: 'nuget', name: 'mongocsharpdriver' },
   ],
 });

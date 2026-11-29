@@ -36,5 +36,6 @@ register({
     { type: 'python', name: 'django-prometheus' },
     { type: 'maven', name: 'io.prometheus:prometheus-metrics-core' },
     { type: 'maven', name: 'io.prometheus:prometheus-metrics-exporter-httpserver' },
+    { type: 'golang', name: 'github.com/prometheus/prometheus' },
   ],
 });

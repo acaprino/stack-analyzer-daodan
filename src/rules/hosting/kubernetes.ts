@@ -17,5 +17,6 @@ register({
     { type: 'githubAction', name: 'azure/k8s-create-secret' },
     { type: 'npm', name: '@pulumi/kubernetes' },
     { type: 'python', name: 'kubernetes' },
+    { type: 'golang', name: 'k8s.io/kubernetes' },
   ],
 });

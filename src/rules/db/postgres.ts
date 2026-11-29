@@ -43,5 +43,6 @@ register({
     { type: 'nuget', name: 'Npgsql.EntityFrameworkCore.PostgreSQL' },
     { type: 'maven', name: 'org.postgresql:postgresql' },
     { type: 'hex', name: 'postgrex' },
+    { type: 'maven', name: 'postgresql:postgresql' },
   ],
 });

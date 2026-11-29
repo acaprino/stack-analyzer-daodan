@@ -103,6 +103,7 @@ exports[`npm > should match everything 1`] = `
   "aws.transcribe",
   "aws.translate",
   "awscdk",
+  "axios",
   "azure",
   "azure.blobstorage",
   "azure.cosmosdb",
@@ -147,8 +148,10 @@ exports[`npm > should match everything 1`] = `
   "campaign-monitor",
   "camunda",
   "capacitorjs",
+  "chai",
   "chakraui",
   "chargebee",
+  "chartjs",
   "chartmogul",
   "chromatic",
   "class-transformer",
@@ -161,11 +164,14 @@ exports[`npm > should match everything 1`] = `
   "cloudflare.turnstile",
   "cloudflare.workers",
   "cloudinary",
+  "codecov",
   "codemirror",
   "codesandbox",
   "cohereai",
   "coinbase",
   "commercetools",
+  "commitizen",
+  "commitlint",
   "composio",
   "conekta",
   "connect-node",
@@ -200,6 +206,7 @@ exports[`npm > should match everything 1`] = `
   "docusign",
   "dodo-payments",
   "dompurify",
+  "dotenv",
   "drizzleorm",
   "duckdb",
   "dynatrace",
@@ -222,6 +229,7 @@ exports[`npm > should match everything 1`] = `
   "expojs",
   "express",
   "facebook",
+  "faker",
   "fastify",
   "fastly",
   "fathom",
@@ -296,6 +304,8 @@ exports[`npm > should match everything 1`] = `
   "gridsome",
   "groq",
   "grpc",
+  "grunt",
+  "gulp",
   "hanko",
   "hashicorp_vault",
   "headlessui",
@@ -336,6 +346,7 @@ exports[`npm > should match everything 1`] = `
   "jira-software",
   "jitsi",
   "joijs",
+  "jquery",
   "jquery-ui",
   "jsonschema",
   "k6",
@@ -367,6 +378,7 @@ exports[`npm > should match everything 1`] = `
   "livechat",
   "livekit",
   "lm-studio",
+  "lodash",
   "logrocket",
   "logsnag",
   "logstash",
@@ -411,6 +423,7 @@ exports[`npm > should match everything 1`] = `
   "mithriljs",
   "mixpanel",
   "mochajs",
+  "momentjs",
   "monacoeditor",
   "monday",
   "mongodb",
@@ -468,6 +481,7 @@ exports[`npm > should match everything 1`] = `
   "pico-css",
   "pinecone",
   "pinia",
+  "pino",
   "pirschanalytics",
   "placekit",
   "plain",
@@ -488,6 +502,7 @@ exports[`npm > should match everything 1`] = `
   "prometheus",
   "propelauth",
   "protobuf",
+  "protractor",
   "pulumi",
   "puppeteer",
   "pusher",
@@ -508,6 +523,7 @@ exports[`npm > should match everything 1`] = `
   "react-bootstrap",
   "react-dom",
   "react-flow",
+  "react-hook-form",
   "react-native",
   "react-native-elements",
   "react-navigation",
@@ -518,6 +534,7 @@ exports[`npm > should match everything 1`] = `
   "readme",
   "reddit",
   "redis",
+  "redux",
   "redwoodjs",
   "refinedev",
   "rekaui",
@@ -580,6 +597,8 @@ exports[`npm > should match everything 1`] = `
   "storybook",
   "strapi",
   "stripe",
+  "styled-components",
+  "stylelint",
   "stylus",
   "stytch",
   "supabase",
@@ -614,6 +633,7 @@ exports[`npm > should match everything 1`] = `
   "trayio",
   "trpc",
   "ts-rest",
+  "tsnode",
   "turborepo",
   "tursodb",
   "twilio",
@@ -671,6 +691,7 @@ exports[`npm > should match everything 1`] = `
   "xai",
   "xendit",
   "xo",
+  "xstate",
   "zapier",
   "zendesk",
   "zipkin",
@@ -1689,6 +1710,16 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "@commitlint/cli",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "@commitlint/config-conventional",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "@composio/client",
     "0.0.0",
   ],
@@ -1870,6 +1901,26 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "@formbricks/js",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "@fortawesome/fontawesome-free",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "@fortawesome/fontawesome-svg-core",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "@fortawesome/free-brands-svg-icons",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "@fortawesome/free-solid-svg-icons",
     "0.0.0",
   ],
   [
@@ -2155,6 +2206,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "@grpc/grpc-js",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "@grpc/proto-loader",
     "0.0.0",
   ],
   [
@@ -4374,6 +4430,11 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "axios",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "azure-functions-core-tools",
     "0.0.0",
   ],
@@ -4494,12 +4555,22 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "chai",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "chargebee",
     "0.0.0",
   ],
   [
     "npm",
     "chargebee-typescript",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "chart.js",
     "0.0.0",
   ],
   [
@@ -4539,12 +4610,22 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "codecov",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "codemirror",
     "0.0.0",
   ],
   [
     "npm",
     "cohere-ai",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "commitizen",
     "0.0.0",
   ],
   [
@@ -4639,6 +4720,11 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "coveralls",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "create-instantsearch-app",
     "0.0.0",
   ],
@@ -4659,12 +4745,107 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "d3-array",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-collection",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-color",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-dispatch",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-drag",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-dsv",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-ease",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-force",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-format",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-geo",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-hierarchy",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-interpolate",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-path",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-quadtree",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-scale",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "d3-selection",
     "0.0.0",
   ],
   [
     "npm",
     "d3-shape",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-time",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-time-format",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-timer",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "d3-transition",
     "0.0.0",
   ],
   [
@@ -4765,6 +4946,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "dompurify",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "dotenv",
     "0.0.0",
   ],
   [
@@ -4874,6 +5060,11 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "faker",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "fastify",
     "0.0.0",
   ],
@@ -4904,7 +5095,17 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "firebase-admin",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "firebase-functions",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "font-awesome",
     "0.0.0",
   ],
   [
@@ -5084,6 +5285,21 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "grpc",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "grunt",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "gulp",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "hexo",
     "0.0.0",
   ],
@@ -5210,6 +5426,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "joi",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "jquery",
     "0.0.0",
   ],
   [
@@ -5345,6 +5566,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "livekit-server-sdk",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "lodash",
     "0.0.0",
   ],
   [
@@ -5490,6 +5716,16 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "mocha",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "moment",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "moment-timezone",
     "0.0.0",
   ],
   [
@@ -5839,6 +6075,11 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "pino",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "pino-papertrail",
     "0.0.0",
   ],
@@ -5930,6 +6171,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "prometheus-gc-stats",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "protractor",
     "0.0.0",
   ],
   [
@@ -6054,6 +6300,11 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "react-hook-form",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "react-icons",
     "0.0.0",
   ],
@@ -6115,6 +6366,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "redis",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "redux",
     "0.0.0",
   ],
   [
@@ -6344,6 +6600,16 @@ exports[`npm > should match everything 2`] = `
   ],
   [
     "npm",
+    "styled-components",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "stylelint",
+    "0.0.0",
+  ],
+  [
+    "npm",
     "stylus",
     "0.0.0",
   ],
@@ -6425,6 +6691,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "trello",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "ts-node",
     "0.0.0",
   ],
   [
@@ -6605,6 +6876,11 @@ exports[`npm > should match everything 2`] = `
   [
     "npm",
     "xo",
+    "0.0.0",
+  ],
+  [
+    "npm",
+    "xstate",
     "0.0.0",
   ],
   [

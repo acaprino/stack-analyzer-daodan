@@ -12,5 +12,10 @@ register({
     { type: 'npm', name: '@iconify-json/fa6-solid' },
     { type: 'npm', name: '@iconify-json/fa' },
     { type: 'maven', name: 'org.webjars.npm:font-awesome' },
+    { type: 'npm', name: '@fortawesome/fontawesome-svg-core' },
+    { type: 'npm', name: '@fortawesome/free-solid-svg-icons' },
+    { type: 'npm', name: 'font-awesome' },
+    { type: 'npm', name: '@fortawesome/fontawesome-free' },
+    { type: 'npm', name: '@fortawesome/free-brands-svg-icons' },
   ],
 });

@@ -216,11 +216,29 @@ This rule decides which technologies of the catalogue of [Rune Icons Brands](htt
 
 ```sh
 node benchmarks/ecosystem-coverage.mjs fetch lists.json
-node benchmarks/rune-coverage.mjs candidates lists.json ../runeicons-brands ../stack-analyser-baseline
-node benchmarks/rune-coverage.mjs check lists.json ../runeicons-brands benchmarks/rune-brands.json .
+python3 -c "import json, sys; sys.path.insert(0, '../daodan/daodan/core'); import registry_build as r; json.dump(r.read_brands(open(sys.argv[1], 'rb').read()), open('brands.json', 'w'))" ../runeicons-brands/dist/brands.generated.js
+node benchmarks/rune-coverage.mjs candidates lists.json brands.json ../stack-analyser-baseline
+node benchmarks/rune-coverage.mjs check lists.json brands.json benchmarks/rune-brands.json .
 ```
 
-`rune-brands.json` holds the 50 decisions. `check` refuses a kept package that is not in the list, that the rule of point 2 does not give to its brand, or that the package at the given folder does not recognise as the brand's technology.
+The brands are read from the syntax tree of the package's data module by Daodan's reader, so no code of the package runs.
+
+`rune-brands.json` holds the decisions. `check` refuses a kept package that is not in the list, that the rule of point 2 does not give to its brand, or that the package at the given folder does not recognise as the brand's technology.
+
+**Amendment of 29 November 2026, before the decisions were written.** The first 50 candidates hold 15 new technologies: 18 are brands the fork has a rule for, whose unrecognised packages are its internal, type, plugin or config packages or, for three, its own SDKs; 11 are a name another project also uses; 6 are languages. The owner asked for 20 to 50. So the rule changes in two points, and nothing else:
+
+- Every candidate is decided, in rank order, not only the first 50.
+- A brand the fork has a rule for keeps the packages of the list that are its own SDK or distribution: they join that rule, as eleven frameworks did in "Ecosystem coverage". Its internal, type, plugin and config packages still count with it.
+
+### Results of 29 November 2026
+
+The lists were fetched at 09:44:00 UTC, with the thresholds of 28 November. Of 139 candidates, 27 are new technologies, 21 brands give packages that join the rule they have, 34 are brands with a rule whose packages count with it, 18 are languages or data formats, and 39 are a name another project also uses or no technology a project declares (`meta` is Dart's annotations, `void` a Rust crate, `jwt` a standard).
+
+The 27 new technologies, by rank: `faker`, `lodash`, `dotenv`, `momentjs`, `jquery`, `redux`, `tsnode`, `grunt`, `protractor`, `seaborn`, `chai`, `networkx`, `axios`, `styled-components`, `mypy`, `gulp`, `pre-commit`, `chartjs`, `commitlint`, `capistrano`, `xstate`, `xgboost`, `fastlane`, `react-hook-form`, `commitizen`, `onnx` and `pino`. `xgboost` takes the id of Daodan's registry, which had it from the CNCF Landscape without a rule.
+
+The packages that join a rule: Firebase's Admin SDK for Node.js and FlutterFire's plugins (`firebase`, `firebase.firestore`, `firebase.messaging`, `firebase.analytics`), Google Cloud's Go client of Firestore, Font Awesome's packages, D3's modules, the Docker SDKs for Python and Go, `k8s.io/kubernetes`, the old Go paths of Redis, InfluxDB, Prometheus and Consul, gRPC's Node.js packages, TensorFlow's GPU and Estimator packages, MongoDB's legacy C# driver, the Android SDK jar, the AWS CLI, Algolia's Ruby client, the old JDBC coordinate of PostgreSQL, the Elasticsearch server artifact, Stylelint's own package, and the uploaders of Codecov and Coveralls.
+
+The release's matcher, with the new packages added on its own code, gives each new package its technology alone and no example of a rule another technology; the 24 cases added to `packageIdentities.test.ts` hold. The before and after on Daodan's corpus waits for the branch's build.
 
 ## Startup
 

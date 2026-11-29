@@ -95,6 +95,7 @@ exports[`golang (lockfile) > should match everything 1`] = `
   "event-store",
   "fastly",
   "fiber",
+  "firebase.firestore",
   "firecrawl",
   "flagd",
   "fluentd",
@@ -157,6 +158,7 @@ exports[`golang (lockfile) > should match everything 1`] = `
   "jfrog",
   "jsonschema",
   "k6",
+  "kubernetes",
   "lago",
   "launchdarkly",
   "lemonsqueezy",
@@ -306,6 +308,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   [
     "golang",
     "cloud.google.com/go/dialogflow",
+    "v1.0.0",
+  ],
+  [
+    "golang",
+    "cloud.google.com/go/firestore",
     "v1.0.0",
   ],
   [
@@ -860,6 +867,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   ],
   [
     "golang",
+    "github.com/docker/docker",
+    "v1.0.0",
+  ],
+  [
+    "golang",
     "github.com/duckdb/duckdb-go",
     "v1.0.0",
   ],
@@ -985,6 +997,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   ],
   [
     "golang",
+    "github.com/go-redis/redis",
+    "v1.0.0",
+  ],
+  [
+    "golang",
     "github.com/go-sql-driver/mysql",
     "v1.0.0",
   ],
@@ -1021,6 +1038,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   [
     "golang",
     "github.com/grpc-ecosystem/grpc-gateway",
+    "v1.0.0",
+  ],
+  [
+    "golang",
+    "github.com/hashicorp/consul",
     "v1.0.0",
   ],
   [
@@ -1066,6 +1088,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   [
     "golang",
     "github.com/hyperdxio/hyperdx-go",
+    "v1.0.0",
+  ],
+  [
+    "golang",
+    "github.com/influxdata/influxdb",
     "v1.0.0",
   ],
   [
@@ -1311,6 +1338,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   [
     "golang",
     "github.com/prometheus/client_golang/prometheus",
+    "v1.0.0",
+  ],
+  [
+    "golang",
+    "github.com/prometheus/prometheus",
     "v1.0.0",
   ],
   [
@@ -1596,6 +1628,11 @@ exports[`golang (lockfile) > should match everything 2`] = `
   [
     "golang",
     "helm.sh/helm/v3",
+    "v1.0.0",
+  ],
+  [
+    "golang",
+    "k8s.io/kubernetes",
     "v1.0.0",
   ],
   [

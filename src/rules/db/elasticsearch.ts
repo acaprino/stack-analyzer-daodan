@@ -28,5 +28,6 @@ register({
     { type: 'terraform.resource', name: 'airbyte_destination_elasticsearch' },
     // The starter brings Spring Data Elasticsearch and the Elasticsearch client.
     { type: 'maven', name: 'org.springframework.boot:spring-boot-starter-data-elasticsearch' },
+    { type: 'maven', name: 'org.elasticsearch:elasticsearch' },
   ],
 });

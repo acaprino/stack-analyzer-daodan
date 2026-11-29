@@ -5,5 +5,9 @@ register({
   name: 'Codecov',
   type: 'ci',
   files: ['.codecov.yml', 'codecov.yml'],
-  dependencies: [{ type: 'githubAction', name: 'codecov/codecov-action' }],
+  dependencies: [
+    { type: 'githubAction', name: 'codecov/codecov-action' },
+    { type: 'npm', name: 'codecov' },
+    { type: 'python', name: 'codecov' },
+  ],
 });

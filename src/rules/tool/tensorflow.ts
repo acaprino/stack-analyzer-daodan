@@ -12,5 +12,7 @@ register({
     { type: 'golang', name: 'github.com/wamuir/graft/tensorflow' },
     { type: 'python', name: 'tensorflow' },
     { type: 'rust', name: 'tensorflow' },
+    { type: 'python', name: 'tensorflow-gpu' },
+    { type: 'python', name: 'tensorflow-estimator' },
   ],
 });

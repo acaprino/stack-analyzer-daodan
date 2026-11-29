@@ -13,5 +13,7 @@ register({
     { type: 'npm', name: '@pulumi/docker' },
     { type: 'python', name: 'pulumi-docker' },
     { type: 'golang', name: 'github.com/pulumi/pulumi-docker' },
+    { type: 'python', name: 'docker' },
+    { type: 'golang', name: 'github.com/docker/docker' },
   ],
 });

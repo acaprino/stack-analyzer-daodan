@@ -10,5 +10,6 @@ register({
     { type: 'maven', name: 'com.android.tools.build:gradle' },
     { type: 'maven', name: /^com\.android\.application$/, example: 'com.android.application' },
     { type: 'maven', name: /^com\.android\.library$/, example: 'com.android.library' },
+    { type: 'maven', name: 'com.google.android:android' },
   ],
 });

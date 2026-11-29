@@ -69,6 +69,8 @@ async function fetchLists(output) {
           downloadsPeriod: item.downloads_period,
           description: item.description ?? '',
           keywords: item.keywords ?? [],
+          homepage: item.homepage ?? '',
+          repositoryUrl: item.repository_url ?? '',
         });
       }
       if (items.at(-1).dependent_repos_count < threshold) break;

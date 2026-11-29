@@ -14,5 +14,6 @@ register({
     { type: 'npm', name: 'php-coveralls' },
     { type: 'ruby', name: 'coveralls' },
     { type: 'ruby', name: 'coveralls_reborn' },
+    { type: 'npm', name: 'coveralls' },
   ],
 });
