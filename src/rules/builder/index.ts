@@ -5,6 +5,7 @@ import './cmake.js';
 import './createReactApp.js';
 import './dotnet.js';
 import './esbuild.js';
+import './fastlane.js';
 import './grunt.js';
 import './gulp.js';
 import './hatchling.js';
