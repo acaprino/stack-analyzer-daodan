@@ -29,6 +29,16 @@ describe('matchAllFiles', () => {
     expect(res).toStrictEqual(exp);
   });
 
+  it('should find file based matching: reflex', () => {
+    const res = matchAllFiles([{ fp: '/rxconfig.py', name: 'rxconfig.py', type: 'file' }], '/');
+
+    const exp = new Map();
+    exp.set('python', ['matched extension: .py']);
+    exp.set('reflex', ['matched file: rxconfig.py']);
+
+    expect(res).toStrictEqual(exp);
+  });
+
   it('should keep the reasons of matchAllFiles when it adds the evidence', () => {
     const files = [
       { fp: '/app/package.json', name: 'package.json', type: 'file' as const },

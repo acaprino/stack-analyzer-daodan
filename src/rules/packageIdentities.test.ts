@@ -325,6 +325,17 @@ const cases: [SupportedDeps, string, string[]][] = [
   ['golang', 'github.com/hashicorp/consul/api', ['consul']],
   ['python', 'docker', ['docker']],
   ['python', 'awscli', ['aws']],
+  ['python', 'customtkinter', ['customtkinter']],
+  ['python', 'nicegui', ['nicegui']],
+  ['python', 'nicegui-extra', []],
+  ['python', 'panel', ['panel']],
+  ['python', 'pywebview', ['pywebview']],
+  ['python', 'reflex', ['reflex']],
+  ['python', 'shiny', ['shiny']],
+  ['python', 'textual', ['textual']],
+  ['python', 'toga', ['toga']],
+  ['python', 'toga-core', ['toga']],
+  ['python', 'wxPython', ['wxpython']],
 ];
 
 // Signs that the registry additions declare wrong and that the fork must not hold as a package. The bare
