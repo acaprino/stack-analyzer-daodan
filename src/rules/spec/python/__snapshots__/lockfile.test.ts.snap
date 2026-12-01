@@ -2110,6 +2110,11 @@ exports[`python lockfile: pyproject.toml > should match everything 2`] = `
   ],
   [
     "python",
+    "sentence-transformers",
+    "4.0.2",
+  ],
+  [
+    "python",
     "sentry_sdk",
     "1.0.0",
   ],
