@@ -24,12 +24,12 @@ It can be helpful for other to get all dependencies or SaaS used in a given git 
 ## Python UI toolkits, frameworks and component libraries
 
 The Daodan fork recognises 42 Python UI technologies from imports in `.py` and `.pyw` files
-in the development version `1.27.6-daodan.10`. They include Tkinter from the Python standard
+as of release `1.27.6-daodan.10`. They include Tkinter from the Python standard
 library, third-party toolkits and frameworks such as PyQt, wxPython and Kivy, and libraries of
 individual widgets such as tkcalendar. The catalogue also covers web and terminal UIs, including
 Streamlit and Textual.
 
-A project containing just this `main.py` is enough to detect both Tkinter and tkcalendar.
+These two lines in `viewer.py` are enough to detect both Tkinter and tkcalendar.
 
 ```python
 from tkinter import ttk as widgets
@@ -41,12 +41,14 @@ The analyser parses the import statements without running the script or requirin
 entry for Tkinter.
 
 ```json
-{ "tech": "tkinter", "kind": "source", "value": "tkinter", "path": "/main.py", "line": 1, "source": "stack-analyser" }
+{ "tech": "tkinter", "kind": "source", "value": "tkinter", "path": "/viewer.py", "line": 1, "source": "stack-analyser" }
 ```
 
-The second line identifies the widget library `tkcalendar` at line 2. This evidence tells you
-which libraries the source imports. Determining whether `python main.py` opens a desktop window
-requires evidence about the startup code.
+The second line identifies the widget library `tkcalendar`. The output records where each library
+is used. Daodan passes desktop toolkit evidence to its configured `commands` delegate together
+with entry points, project files and documentation. For example, the delegate can identify
+`python launcher.py` as the start command when `launcher.py` opens the UI defined in `viewer.py`.
+[Daodan command discovery](https://github.com/acaprino/daodan/blob/develop/daodan/core/delegated_tasks/README.md#il-compito-commands)
 
 ## CLI
 
