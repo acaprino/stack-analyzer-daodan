@@ -1,6 +1,6 @@
 {
   "name": "stack-analyzer-daodan",
-  "version": "1.27.6-daodan.9",
+  "version": "1.27.6-daodan.10",
   "description": "Static detection of the technologies a repository uses, with evidence for each one. Fork of @specfy/stack-analyser.",
   "main": "./dist/index.js",
   "bin": {
@@ -48,6 +48,7 @@
   "dependencies": {
     "@actions/core": "1.11.1",
     "@cdktf/hcl2json": "0.21.0",
+    "@lezer/python": "1.1.22",
     "commander": "14.0.0",
     "consola": "3.4.2",
     "dockerfile-ast": "0.7.1",
@@ -64,6 +65,7 @@
   "bundledDependencies": [
     "@actions/core",
     "@cdktf/hcl2json",
+    "@lezer/python",
     "commander",
     "consola",
     "dockerfile-ast",

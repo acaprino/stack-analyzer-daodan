@@ -21,6 +21,33 @@ The library dives into any folders, read package.json, docker-compose.yml, go.mo
 It is directly used by [getstack.dev](https://getstack.dev) to create an exhaustive map of all technologies used in the open-source world.
 It can be helpful for other to get all dependencies or SaaS used in a given git repository.
 
+## Python UI toolkits, frameworks and component libraries
+
+The Daodan fork recognises 42 Python UI technologies from imports in `.py` and `.pyw` files
+in the development version `1.27.6-daodan.10`. They include Tkinter from the Python standard
+library, third-party toolkits and frameworks such as PyQt, wxPython and Kivy, and libraries of
+individual widgets such as tkcalendar. The catalogue also covers web and terminal UIs, including
+Streamlit and Textual.
+
+A project containing just this `main.py` is enough to detect both Tkinter and tkcalendar.
+
+```python
+from tkinter import ttk as widgets
+from tkcalendar import DateEntry
+```
+
+The analyser parses the import statements without running the script or requiring a
+`pyproject.toml`. Each match appears in `evidence` with its module, file and line, as in this
+entry for Tkinter.
+
+```json
+{ "tech": "tkinter", "kind": "source", "value": "tkinter", "path": "/main.py", "line": 1, "source": "stack-analyser" }
+```
+
+The second line identifies the widget library `tkcalendar` at line 2. This evidence tells you
+which libraries the source imports. Determining whether `python main.py` opens a desktop window
+requires evidence about the startup code.
+
 ## CLI
 
 The CLI and the library need Node.js 20 or later.
@@ -175,6 +202,13 @@ for is left out of its entry.
 ```
 
 - `hosts`, `dotenv` and `extensions` are lists of strings.
+- `pythonImports` lists the case-sensitive module names a rule recognises in Python source.
+  This command lists each supported technology alongside its import names.
+
+  ```sh
+  jq -r '.[] | select(.pythonImports) | [.tech, (.pythonImports | join(", "))] | @tsv' catalogue.json
+  ```
+
 - `dependencies` holds `{ "type", "name" }` for a package name, and `{ "type", "pattern" }` for a regular expression,
   with `"flags"` added when it has any. `pattern` is the source of the expression, so `new RegExp(pattern, flags)`
   gives it back. The example that goes with a pattern is not written.
